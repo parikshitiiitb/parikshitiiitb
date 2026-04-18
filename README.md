@@ -103,7 +103,7 @@ I write about production AI engineering — the gap between demos and real syste
 - **Substack**: [The Production ML Dispatch](https://productionmldispatch.substack.com)
 - — Real lessons from building AI at scale. Biweekly.
 - **Medium / TDS**: Long-form technical deep-dives on RAG, MLOps, inference optimization
-- **LinkedIn**: [linkedin.com/in/parikshitiitb](https://linkedin.com/in/parikshitiitb)
+- **LinkedIn**: [linkedin.com/in/parikshitiiitb](https://linkedin.com/in/parikshitiiitb)
 
 ---
 
@@ -119,7 +119,7 @@ I write about production AI engineering — the gap between demos and real syste
 
 ![Profile Views](https://komarev.com/ghpvc/?username=parikshitiiitb&color=2da44e&style=flat&label=Profile+Views)
 
-![Wakatime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=parikshitsharma&theme=default&hide_border=true&layout=compact)
+![Wakatime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=parikshitiiitb&theme=default&hide_border=true&layout=compact)
 
 ---
 
@@ -128,5 +128,5 @@ I write about production AI engineering — the gap between demos and real syste
 If you're working on production AI systems, I'd love to talk.
 
 - Email: psharma2345@gmail.com
-- LinkedIn: [linkedin.com/in/parikshitiitb](https://linkedin.com/in/parikshitiitb)
+- LinkedIn: [linkedin.com/in/parikshitiiitb](https://linkedin.com/in/parikshitiiitb)
 - Substack: [productionmldispatch.substack.com](https://productionmldispatch.substack.com)
