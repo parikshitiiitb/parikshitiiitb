@@ -100,8 +100,8 @@ I work at the intersection of LLMs, MLOps, and distributed systems turning exper
 
 I write about production AI engineering — the gap between demos and real systems.
 
-- **Substack**: [The Production ML Dispatch](https://productionmldispatch.substack.com)
-- — Real lessons from building AI at scale. Biweekly.
+- **Substack**: [The Production ML Dispatch](https://parikshitiiitb.substack.com)
+- Real lessons from building AI at scale. Biweekly.
 - **Medium / TDS**: Long-form technical deep-dives on RAG, MLOps, inference optimization
 - **LinkedIn**: [linkedin.com/in/parikshitiiitb](https://linkedin.com/in/parikshitiiitb)
 
@@ -129,4 +129,4 @@ If you're working on production AI systems, I'd love to talk.
 
 - Email: psharma2345@gmail.com
 - LinkedIn: [linkedin.com/in/parikshitiiitb](https://linkedin.com/in/parikshitiiitb)
-- Substack: [productionmldispatch.substack.com](https://productionmldispatch.substack.com)
+- Substack: [parikshitiiitb.substack.com](https://parikshitiiitb.substack.com)
